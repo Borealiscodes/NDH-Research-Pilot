@@ -1,4 +1,13 @@
----
+**Post-Upload Errata & Methodological Critique (LLM Blind Spots on Domestic & Child Abuse):**
+
+In the spirit of Benjamin Franklin’s own printer’s *Errata*—and mirroring the central thesis of this note regarding epistemic blind spots—this metadata record documents a critical correction to the initial `v1.0` file uploaded prior to this revision:
+
+1. **Affirmation of Justified Flight & Context of Child Abuse:** The author explicitly affirms Benjamin Franklin’s 1723 flight from his Boston apprenticeship as a justified act of self-preservation and bodily autonomy. While 18th-century colonial positive law treated breaking an apprenticeship indenture as a criminal breach of contract, modern historical and legal scholarship properly contextualizes the physical beatings and coercive labor inflicted upon minor apprentices—such as the twelve-to-seventeen-year-old Franklin—as child abuse and domestic violence.
+
+2. **Critique of LLM Scaffolding & Uncritical Textual Mirroring:** The initial `v1.0` draft inadvertently grouped Franklin’s 1723 escape alongside his later personal *Errata*, phrasing the sequence in a manner that could be read as characterizing flight from domestic violence as a moral failing or breach of trust. This oversight illustrates a significant epistemic flaw in LLM-assisted synthesis: even when accurately quoting primary autobiographical text, language models frequently reproduce the internal framing of 18th-century positive law and retrospective authorial guilt without flagging normative harm—specifically, the conflation of escaping domestic or child abuse with moral failure. The author records this *Errata* openly here to sever that implication and affirm that unilateral exit from abusive legal bondage is an act of human dignity, not an error requiring moral penance.
+
+ 
+ ---
 title: "The Uncounted Thirteenth: Epistemic Blind Spots, Moral Axioms, and the Architecture of Self-Correction in Benjamin Franklin’s 1726–1784 Moral Ledger"
 author: "Hedling, Borealis Serenity"
 date: "2026-12-05"
