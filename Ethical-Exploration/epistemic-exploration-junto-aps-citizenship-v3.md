@@ -1,3 +1,11 @@
+## Historical Accuracy & Theoretical Abstraction Disclaimer
+This analysis treats Benjamin Franklin’s 1727 Junto primarily as an institutional blueprint and epistemic model rather than an exhaustive social history. While the club's core structural rules—including its four initiation pledges, anti-dogmatism norms, 12-member cap, spin-off model, and the "deserving stranger" standing query—are grounded in primary historical records, abstracting them for theoretical comparison entails the following scope boundaries:
+* Structural Design vs. Biographical Nuance: The discussion isolates the formal mechanics and egalitarian intent of the Junto's rules while setting aside the personal contradictions, retrospective self-fashioning in Franklin’s Autobiography, and socio-economic evolution of its individual members over time.
+* Idealized Function vs. Lived Practice: Treating the Junto as an outward-facing engine of mutual aid reflects its stated operational design, though in everyday 18th-century colonial practice, the club also functioned as an informal civic and commercial network embedded within the social norms and exclusions of its era.
+* Comparative Abstraction: Contrasting the 1727 Junto with modern honorific academies or legal frameworks (such as the modern American Philosophical Society) uses the Junto as a conceptual benchmark for principles-based belonging rather than claiming direct, one-to-one historical equivalence across centuries.
+
+
+
 # Preprint: Epistemic Inclusion, Institutional Gatekeeping, and the Ontological vs. Positive Definition of Citizenship
 
 **Author:** Borealis Serenity Hedling (with AI structural-documentation scaffolding)  
